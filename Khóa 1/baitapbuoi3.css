@@ -1,0 +1,17 @@
+body{
+    margin:0;
+    height: 1000px;
+}
+.narbar{
+    position: fixed;
+    width:100%;
+    top:0;
+    left: 0;
+    background-color: black;
+    color: white;
+
+}
+.content{
+    margin-top: 100px;
+    padding: 20px;
+}

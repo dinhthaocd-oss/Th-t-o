@@ -1,0 +1,33 @@
+.billing-addres-container {
+    width: 800px;
+    margin: 100px auto;
+    padding: 30px;
+    background-color: antiquewhite;
+    border-radius: 20px;
+    box-shadow: 5px;
+}
+.Username, .Email, .Adress, .City, .Card, .Credit, .exp-month, .State, .Zip-Code, .exp-year, .CVV{
+    font-family: Sans-serif;
+    font-weight: bold;
+}
+
+.Input{
+    border: solid 2px black;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: color-mix(in srgb, antiquewhite 50%, white);
+}
+
+.button{
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: green;
+    width : 100%;
+}

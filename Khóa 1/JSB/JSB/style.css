@@ -1,0 +1,40 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.header{
+    height: 80px;
+    width: 100%;
+}
+
+.menu{
+    width: 1120px;
+    height: 80px;
+    margin: 0 auto;
+    background-color: pink;
+    display: flex;
+}
+
+.ele-logo{
+    width: 120px;
+    height: 56px;
+    padding: 8px;
+}
+
+ul.narbar-menu{
+    display:flex;
+    gap: 30px;
+}
+
+ul.narbar-menu li{
+    list-style: none;
+}
+.banner{
+    width: 99%;
+    height: 20px auto;
+}
+.banner img{
+    width: 100%;
+    height: auto;
+}

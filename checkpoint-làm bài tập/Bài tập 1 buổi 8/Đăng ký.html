@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="billing-addres-container">
+        <h1>Register</h1>
+        <form action="" method="post">
+
+            <label class="Username" for="username">Username:</label> <br> <br>
+            <input 
+                minlength="6"
+                maxlength="18"
+                class="Input"
+                type="text" 
+                id="username" 
+                placeholder="Enter Username" required> <br><br>
+
+            <label class="Email" for="email">Email:</label> <br> <br>
+            <input 
+                class="Input"
+                type="email" 
+                id="email" 
+                placeholder="Enter Email" required> <br><br>
+
+            <label class="Password" for="password">Password:</label> <br> <br>
+            <input 
+                minlength="6"
+                maxlength="18"
+                class="Input"
+                type="password" 
+                id="password" 
+                placeholder="Enter Password" required> <br><br>
+
+            <label class="ConfirmPassword" for="confirm-password">Confirm password:</label> <br> <br>
+            <input 
+                minlength="6"
+                maxlength="18"
+                class="Input"
+                type="password" 
+                id="confirm-password" 
+                placeholder="Confirm Password" required> <br><br>
+
+            <input class="button" type="submit" value="Register"> 
+        </form>
+    </div>
+</body>
+</html>

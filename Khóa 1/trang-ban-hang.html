@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Góc Cây Xanh - Trang bán hàng</title>
+<style>
+  :root {
+    --nen: #f6f3ec;
+    --la-dam: #3c5b3e;
+    --la-nhat: #7c9b6f;
+    --dat: #b5764f;
+    --chu: #2c2a26;
+    --trang: #ffffff;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: var(--nen);
+    color: var(--chu);
+    padding-bottom: 60px;
+  }
+
+  header {
+    padding: 28px 6vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e0dccf;
+  }
+
+  header .logo {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--la-dam);
+    letter-spacing: 0.5px;
+  }
+
+  header .logo span { color: var(--dat); }
+
+  header nav a {
+    margin-left: 28px;
+    text-decoration: none;
+    color: var(--chu);
+    font-size: 15px;
+  }
+
+  .hero {
+    padding: 60px 6vw 40px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(28px, 4vw, 44px);
+    color: var(--la-dam);
+    max-width: 700px;
+    margin: 0 auto 14px;
+    line-height: 1.3;
+  }
+
+  .hero p {
+    color: #6a6656;
+    font-size: 16px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .san-pham {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 28px;
+    padding: 40px 6vw 0;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* Buoc 1: card la thanh phan cha, gan position: relative
+     de lam moc dinh vi cho nut Mua ngay ben trong */
+  .card {
+    position: relative;
+    background: var(--trang);
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(60, 91, 62, 0.08);
+    transition: transform 0.2s ease;
+  }
+
+  .card:hover { transform: translateY(-4px); }
+
+  .card .anh-wrap {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+  }
+
+  .card .anh-wrap img,
+  .card .anh-wrap .anh-nen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .anh-nen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 54px;
+  }
+
+  .cay-1 { background: linear-gradient(160deg, #e7efdd, #c7d9b4); }
+  .cay-2 { background: linear-gradient(160deg, #f0e6d6, #ddc8a6); }
+  .cay-3 { background: linear-gradient(160deg, #e3ece6, #b9d3c2); }
+  .cay-4 { background: linear-gradient(160deg, #f2e3da, #e0b79c); }
+
+  /* Buoc 2: nut Mua ngay gan position: absolute
+     no se dinh vi theo the cha gan relative gan nhat, tuc la .card
+     dung top/right de dua no vao goc tren ben phai cua anh */
+  .nut-mua {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: var(--dat);
+    color: var(--trang);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.18);
+  }
+
+  .nut-mua:hover { background: #9c5f3d; }
+
+  .nhan-giam {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: var(--la-dam);
+    color: var(--trang);
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+
+  .thong-tin {
+    padding: 16px 18px 20px;
+  }
+
+  .thong-tin .ten {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .thong-tin .mo-ta {
+    font-size: 13px;
+    color: #837e6d;
+    margin-bottom: 10px;
+  }
+
+  .thong-tin .gia {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--la-dam);
+  }
+
+  .thong-tin .gia-cu {
+    font-size: 13px;
+    color: #a39d8c;
+    text-decoration: line-through;
+    font-weight: 400;
+    margin-left: 8px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">G 
+    <a href="#">Sản phẩm</a>
+    <a href="#">Về chúng tôi</a>
+    <a href="#">Liên hệ</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Mang một góc thiên nhiên nhỏ về căn phòng của bạn</h1>
+  <p>Cây cảnh mini tuyển chọn, dễ chăm, giao tận nơi trong 24 giờ.</p>
+</section>
+
+<section class="san-pham">
+
+  <div class="card">
+    <div class="anh-wrap">
+      <div class="anh-nen cay-1">🌵</div>
+      <span class="nhan-giam">-15%</span>
+      <button class="nut-mua">Mua ngay</button>
+    </div>
+    <div class="thong-tin">
+      <div class="ten">Xương rồng tai thỏ</div>
+      <div class="mo-ta">Chậu sứ mini, cao 12cm</div>
+      <div class="gia">85.000đ <span class="gia-cu">100.000đ</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="anh-wrap">
+      <div class="anh-nen cay-2">🪴</div>
+      <button class="nut-mua">Mua ngay</button>
+    </div>
+    <div class="thong-tin">
+      <div class="ten">Trầu bà lá xẻ</div>
+      <div class="mo-ta">Chậu đất nung, cao 30cm</div>
+      <div class="gia">150.000đ</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="anh-wrap">
+      <div class="anh-nen cay-3">🌿</div>
+      <span class="nhan-giam">Mới về</span>
+      <button class="nut-mua">Mua ngay</button>
+    </div>
+    <div class="thong-tin">
+      <div class="ten">Lưỡi hổ mini</div>
+      <div class="mo-ta">Lọc không khí, chịu bóng tốt</div>
+      <div class="gia">95.000đ</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="anh-wrap">
+      <div class="anh-nen cay-4">🍀</div>
+      <button class="nut-mua">Mua ngay</button>
+    </div>
+    <div class="thong-tin">
+      <div class="ten">Sen đá hồng</div>
+      <div class="mo-ta">Chậu treo mini, cao 8cm</div>
+      <div class="gia">65.000đ</div>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>
